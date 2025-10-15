@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحة Karim - إشارات Aviator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(to bottom, #060b1a, #000000);
+      color: white;
+      text-align: center;
+      direction: rtl;
+    }
+    .button {
+      background: linear-gradient(45deg, #d4145a, #fbb03b);
+      border: none;
+      border-radius: 20px;
+      color: white;
+      padding: 15px 30px;
+      margin: 10px;
+      font-size: 1.2em;
+      cursor: pointer;
+      box-shadow: 0 0 20px rgba(255, 0, 100, 0.6);
+      text-decoration: none;
+      display: inline-block;
+    }
+    .button-green {
+      background: linear-gradient(45deg, #0f0, #0c0);
+      box-shadow: 0 0 20px rgba(0, 255, 0, 0.6);
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 10px #0f0; }
+      50% { box-shadow: 0 0 30px #0f0; }
+      100% { box-shadow: 0 0 10px #0f0; }
+    }
+    .section {
+      padding: 30px 20px;
+    }
+    table {
+      margin: 0 auto;
+      border-collapse: collapse;
+      width: 80%;
+      margin-bottom: 40px;
+    }
+    th, td {
+      padding: 12px;
+      border-bottom: 1px solid #444;
+    }
+    .comment {
+      background: #111c2b;
+      margin: 10px auto;
+      padding: 15px;
+      border-radius: 15px;
+      max-width: 700px;
+      display: flex;
+      align-items: center;
+    }
+    .comment img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      margin-left: 15px;
+    }
+    .comment-info span:first-child {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    #signal-display {
+      font-size: 1.5em;
+      color: #00ffcc;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="section">
+    <h1>🚀 دورك مازال، استنى إشارة قوية بعد لحظات!</h1>
+    <a class="button" href="https://t.me/Karim_dz_bot" target="_blank">✉️ تحدث مع Karim</a>
+    <a class="button" href="https://reffpa.com/L?tag=d_3716855m_29091c_tam&site=3716855&ad=29091&r=registration" target="_blank">🎮 سجل في 1xBet</a>
+    <button class="button button-green" onclick="getSignal()">✅ احصل على إشارة</button>
+    <div id="signal-display"></div>
+  </div>
+
+  <div class="section">
+    <h2>الفائزين السابقين 🎉</h2>
+    <table>
+      <tr><th>الاسم</th><th>التعليق</th><th>الأرباح</th></tr>
+      <tr><td>أحمد العربي</td><td>شكراً Karim، سددت ديوني وولاو مريّح</td><td>912,350 DZD</td></tr>
+      <tr><td>سامي بن عمر</td><td>بصراحة كنت مش مصدق، وولّت أرباحي يومية</td><td>2,145,700 DZD</td></tr>
+      <tr><td>نجوى</td><td>Karim غير حياتي، الآن أنا حرة</td><td>1,805,600 DZD</td></tr>
+      <tr><td>طارق منصور</td><td>ما بقيتش محتاج نخدم، عندي كلشي!</td><td>1,523,100 DZD</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="comment">
+      <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="avatar">
+      <div class="comment-info">
+        <span>يوسف بن علي</span>
+        <span>Karim ساعدني نسد قروض البنك. شكراً بزاف!</span>
+      </div>
+    </div>
+    <div class="comment">
+      <img src="https://randomuser.me/api/portraits/men/2.jpg" alt="avatar">
+      <div class="comment-info">
+        <span>كريم الجبالي</span>
+        <span>في البداية كنت شاك، وولّيت نربح آلاف الدنانير!</span>
+      </div>
+    </div>
+    <div class="comment">
+      <img src="https://randomuser.me/api/portraits/women/3.jpg" alt="avatar">
+      <div class="comment-info">
+        <span>ريم منصور</span>
+        <span>دابا عايشين بحرية مالية بفضل Karim ❤️</span>
+      </div>
+    </div>
+    <div class="comment">
+      <img src="https://randomuser.me/api/portraits/men/4.jpg" alt="avatar">
+      <div class="comment-info">
+        <span>مروان بن سالم</span>
+        <span>Karim غير حياتي بالكامل، شكراً بزاف!</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let signalActive = false;
+
+    function getSignal() {
+      const display = document.getElementById('signal-display');
+      
+      if (signalActive) {
+        display.textContent = '🎯 الإشارة قيد التحضير، صبر شوية...';
+        return;
+      }
+      
+      signalActive = true;
+      let multiplier;
+      const random = Math.random();
+      
+      if (random < 0.7) {
+        multiplier = (Math.random() * (1.45 - 1) + 1).toFixed(2); // 70% بين 1 و 1.45
+      } else if (random < 0.93) {
+        multiplier = (Math.random() * (5 - 1.8) + 1.8).toFixed(2); // 23% بين 1.8 و 5
+      } else if (random < 0.99) {
+        multiplier = (Math.random() * (70 - 15) + 15).toFixed(2); // 6% بين 15 و 70
+      } else {
+        multiplier = (Math.random() * (190 - 100) + 100).toFixed(2); // 1% بين 100 و 190
+      }
+      
+      display.textContent = `🚀 إشارة جديدة جاهزة: ×${multiplier} (بعد إيداع 1800 DZD على الحساب الجديد)`;
+      setTimeout(() => {
+        signalActive = false;
+      }, 9000);
+    }
+  </script>
+</body>
+</html>
