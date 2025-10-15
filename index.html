@@ -37,19 +37,14 @@
       50% { box-shadow: 0 0 30px #0f0; }
       100% { box-shadow: 0 0 10px #0f0; }
     }
-    .section {
-      padding: 30px 20px;
-    }
+    .section { padding: 30px 20px; }
     table {
       margin: 0 auto;
       border-collapse: collapse;
       width: 80%;
       margin-bottom: 40px;
     }
-    th, td {
-      padding: 12px;
-      border-bottom: 1px solid #444;
-    }
+    th, td { padding: 12px; border-bottom: 1px solid #444; }
     .comment {
       background: #111c2b;
       margin: 10px auto;
@@ -144,16 +139,16 @@
       const random = Math.random();
       
       if (random < 0.7) {
-        multiplier = (Math.random() * (1.45 - 1) + 1).toFixed(2); // 70% بين 1 و 1.45
+        multiplier = (Math.random() * (1.45 - 1) + 1).toFixed(2);
       } else if (random < 0.93) {
-        multiplier = (Math.random() * (5 - 1.8) + 1.8).toFixed(2); // 23% بين 1.8 و 5
+        multiplier = (Math.random() * (5 - 1.8) + 1.8).toFixed(2);
       } else if (random < 0.99) {
-        multiplier = (Math.random() * (70 - 15) + 15).toFixed(2); // 6% بين 15 و 70
+        multiplier = (Math.random() * (70 - 15) + 15).toFixed(2);
       } else {
-        multiplier = (Math.random() * (190 - 100) + 100).toFixed(2); // 1% بين 100 و 190
+        multiplier = (Math.random() * (190 - 100) + 100).toFixed(2);
       }
       
-      display.textContent = `🚀 إشارة جديدة جاهزة: ×${multiplier} (بعد إيداع 1800 DZD على الحساب الجديد)`;
+      display.textContent = `🚀 إشارة جديدة جاهزة: ×${multiplier}`;
       setTimeout(() => {
         signalActive = false;
       }, 9000);
@@ -161,3 +156,4 @@
   </script>
 </body>
 </html>
+
